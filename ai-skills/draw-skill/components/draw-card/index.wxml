@@ -1,0 +1,15 @@
+<view class="draw-card">
+  <view class="draw-card__grid {{images.length > 1 ? 'draw-card__grid--multi' : ''}}">
+    <image
+      wx:for="{{images}}"
+      wx:key="image_url"
+      class="draw-card__img"
+      src="{{item.image_url}}"
+      mode="aspectFill"
+      data-url="{{item.image_url}}"
+      bindtap="onPreview"
+      binderror="onImgError"
+    />
+  </view>
+  <view wx:if="{{prompt}}" class="draw-card__caption">{{prompt}}</view>
+</view>

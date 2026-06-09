@@ -1,0 +1,33 @@
+.draw-card {
+  padding: 16rpx;
+  border-radius: 20rpx;
+  background: #fff;
+}
+
+.draw-card__grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 12rpx;
+}
+
+.draw-card__grid--multi {
+  grid-template-columns: repeat(2, 1fr);
+}
+
+.draw-card__img {
+  width: 100%;
+  height: 480rpx;
+  border-radius: 16rpx;
+  background: #f2f3f5;
+}
+
+.draw-card__grid--multi .draw-card__img {
+  height: 320rpx;
+}
+
+.draw-card__caption {
+  margin-top: 16rpx;
+  font-size: 26rpx;
+  color: #646a73;
+  line-height: 1.5;
+}

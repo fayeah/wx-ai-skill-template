@@ -1,0 +1,7 @@
+{
+  "comment": "把下面 scripts 合并进你 uni-app 项目的 package.json（build:mp-weixin 用你已有的那条）",
+  "scripts": {
+    "inject:ai": "node scripts/inject-ai-skill.js",
+    "build:ai": "npm run build:mp-weixin && node scripts/inject-ai-skill.js dist/build/mp-weixin"
+  }
+}
